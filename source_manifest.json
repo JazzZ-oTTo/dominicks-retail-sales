@@ -1,0 +1,42 @@
+[
+  {
+    "url": "https://www.chicagobooth.edu/-/media/enterprise/centers/kilts/datasets/dominicks-dataset/movement_csv-files/wsdr.zip",
+    "download": "wsdr.zip",
+    "download_bytes": 98229339,
+    "download_sha256": "0926fb3534a4b77758f331f94d5db81ae1e2dafd650277bab85669c86921f087",
+    "csv": "wsdr.csv",
+    "csv_bytes": 1213219657,
+    "csv_sha256": "fe74e219c085b093cb206ff2438c1b45932557198e7ea740c2e685fc287edf87",
+    "records": 17730501
+  },
+  {
+    "url": "https://www.chicagobooth.edu/-/media/enterprise/centers/kilts/datasets/dominicks-dataset/upc_csv-files/upcsdr.csv",
+    "download": "upcsdr.csv",
+    "download_bytes": 86003,
+    "download_sha256": "f505c8c341d9ed29f186bbb203d7849ddfec5f2f9b41e3501de4565bbffcc277",
+    "csv": "upcsdr.csv",
+    "csv_bytes": 86003,
+    "csv_sha256": "f505c8c341d9ed29f186bbb203d7849ddfec5f2f9b41e3501de4565bbffcc277",
+    "records": 1746
+  },
+  {
+    "url": "https://www.chicagobooth.edu/-/media/enterprise/centers/kilts/datasets/dominicks-dataset/movement_csv-files/wcoo.zip",
+    "download": "wcoo.zip",
+    "download_bytes": 62130356,
+    "download_sha256": "d450424d7b95682ee0d1d469c3556c557c77012d6a06afd4601efdb78508c850",
+    "csv": "wcoo.csv",
+    "csv_bytes": 917078788,
+    "csv_sha256": "119281c82a57c3feb6e9810bd46d7186c3192971cc50650bbb6bd6a8e42f71e7",
+    "records": 13447807
+  },
+  {
+    "url": "https://www.chicagobooth.edu/-/media/enterprise/centers/kilts/datasets/dominicks-dataset/upc_csv-files/upccoo.csv",
+    "download": "upccoo.csv",
+    "download_bytes": 59679,
+    "download_sha256": "e1497df972587a42da4e2ade17096e927997af047a6b572ac04aa63a77728878",
+    "csv": "upccoo.csv",
+    "csv_bytes": 59679,
+    "csv_sha256": "e1497df972587a42da4e2ade17096e927997af047a6b572ac04aa63a77728878",
+    "records": 1126
+  }
+]

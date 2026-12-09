@@ -1,0 +1,8 @@
+.venv/
+data/
+work/
+__pycache__/
+*.pyc
+spark-warehouse/
+metastore_db/
+.DS_Store

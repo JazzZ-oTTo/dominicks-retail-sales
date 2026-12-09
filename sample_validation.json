@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "checks": [
+    "bundle arithmetic",
+    "independent rows",
+    "independent units",
+    "independent decimal sales"
+  ],
+  "expected": {
+    "sdr": {
+      "rows": 9542,
+      "units": 372289,
+      "sales": "2144264.8700000000"
+    },
+    "coo": {
+      "rows": 10000,
+      "units": 17303,
+      "sales": "36034.6300000000"
+    }
+  }
+}
