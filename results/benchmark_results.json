@@ -1,0 +1,380 @@
+[
+  {
+    "source": "raw",
+    "seconds": 543.6026420611888,
+    "checksums": [
+      {
+        "category": "coo",
+        "rows": 13179322,
+        "units": 62256181,
+        "sales": "123828335.1216156641",
+        "matched": 13179322,
+        "rolling_checksum": "485798094.8297919901",
+        "observed_checksum": 127072
+      },
+      {
+        "category": "sdr",
+        "rows": 17476933,
+        "units": 297652512,
+        "sales": "483049971.4687104013",
+        "matched": 17476933,
+        "rolling_checksum": "1893849160.4453177956",
+        "observed_checksum": 127857
+      }
+    ],
+    "application_id": "application_1788279331828_16648",
+    "spark": "3.5.3",
+    "configuration": {
+      "spark.eventLog.dir": "hdfs:///user/jw10014_nyu_edu/dominicks_rebuild/20261213_v1/events",
+      "spark.eventLog.enabled": "true",
+      "spark.executor.memory": "4g",
+      "spark.driver.memory": "3g",
+      "spark.executor.instances": "1",
+      "spark.dynamicAllocation.enabled": "false",
+      "spark.sql.ansi.enabled": "false",
+      "spark.sql.shuffle.partitions": "64",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.executor.cores": "2",
+      "spark.master": "yarn"
+    },
+    "round": 1,
+    "executors": 1,
+    "sequence": 1
+  },
+  {
+    "source": "raw",
+    "seconds": 267.7346832770854,
+    "checksums": [
+      {
+        "category": "coo",
+        "rows": 13179322,
+        "units": 62256181,
+        "sales": "123828335.1216156641",
+        "matched": 13179322,
+        "rolling_checksum": "485798094.8297919901",
+        "observed_checksum": 127072
+      },
+      {
+        "category": "sdr",
+        "rows": 17476933,
+        "units": 297652512,
+        "sales": "483049971.4687104013",
+        "matched": 17476933,
+        "rolling_checksum": "1893849160.4453177956",
+        "observed_checksum": 127857
+      }
+    ],
+    "application_id": "application_1788279331828_16652",
+    "spark": "3.5.3",
+    "configuration": {
+      "spark.eventLog.dir": "hdfs:///user/jw10014_nyu_edu/dominicks_rebuild/20261213_v1/events",
+      "spark.eventLog.enabled": "true",
+      "spark.executor.memory": "4g",
+      "spark.driver.memory": "3g",
+      "spark.dynamicAllocation.enabled": "false",
+      "spark.executor.instances": "2",
+      "spark.sql.ansi.enabled": "false",
+      "spark.sql.shuffle.partitions": "64",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.executor.cores": "2",
+      "spark.master": "yarn"
+    },
+    "round": 1,
+    "executors": 2,
+    "sequence": 2
+  },
+  {
+    "source": "raw",
+    "seconds": 169.40469020046294,
+    "checksums": [
+      {
+        "category": "coo",
+        "rows": 13179322,
+        "units": 62256181,
+        "sales": "123828335.1216156641",
+        "matched": 13179322,
+        "rolling_checksum": "485798094.8297919901",
+        "observed_checksum": 127072
+      },
+      {
+        "category": "sdr",
+        "rows": 17476933,
+        "units": 297652512,
+        "sales": "483049971.4687104013",
+        "matched": 17476933,
+        "rolling_checksum": "1893849160.4453177956",
+        "observed_checksum": 127857
+      }
+    ],
+    "application_id": "application_1788279331828_16654",
+    "spark": "3.5.3",
+    "configuration": {
+      "spark.eventLog.dir": "hdfs:///user/jw10014_nyu_edu/dominicks_rebuild/20261213_v1/events",
+      "spark.executor.instances": "4",
+      "spark.eventLog.enabled": "true",
+      "spark.executor.memory": "4g",
+      "spark.driver.memory": "3g",
+      "spark.dynamicAllocation.enabled": "false",
+      "spark.sql.ansi.enabled": "false",
+      "spark.sql.shuffle.partitions": "64",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.executor.cores": "2",
+      "spark.master": "yarn"
+    },
+    "round": 1,
+    "executors": 4,
+    "sequence": 3
+  },
+  {
+    "source": "raw",
+    "seconds": 478.454604100436,
+    "checksums": [
+      {
+        "category": "coo",
+        "rows": 13179322,
+        "units": 62256181,
+        "sales": "123828335.1216156641",
+        "matched": 13179322,
+        "rolling_checksum": "485798094.8297919901",
+        "observed_checksum": 127072
+      },
+      {
+        "category": "sdr",
+        "rows": 17476933,
+        "units": 297652512,
+        "sales": "483049971.4687104013",
+        "matched": 17476933,
+        "rolling_checksum": "1893849160.4453177956",
+        "observed_checksum": 127857
+      }
+    ],
+    "application_id": "application_1788279331828_16655",
+    "spark": "3.5.3",
+    "configuration": {
+      "spark.eventLog.dir": "hdfs:///user/jw10014_nyu_edu/dominicks_rebuild/20261213_v1/events",
+      "spark.eventLog.enabled": "true",
+      "spark.executor.memory": "4g",
+      "spark.driver.memory": "3g",
+      "spark.executor.instances": "1",
+      "spark.dynamicAllocation.enabled": "false",
+      "spark.sql.ansi.enabled": "false",
+      "spark.sql.shuffle.partitions": "64",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.executor.cores": "2",
+      "spark.master": "yarn"
+    },
+    "round": 2,
+    "executors": 1,
+    "sequence": 4
+  },
+  {
+    "source": "raw",
+    "seconds": 261.8419711254537,
+    "checksums": [
+      {
+        "category": "coo",
+        "rows": 13179322,
+        "units": 62256181,
+        "sales": "123828335.1216156641",
+        "matched": 13179322,
+        "rolling_checksum": "485798094.8297919901",
+        "observed_checksum": 127072
+      },
+      {
+        "category": "sdr",
+        "rows": 17476933,
+        "units": 297652512,
+        "sales": "483049971.4687104013",
+        "matched": 17476933,
+        "rolling_checksum": "1893849160.4453177956",
+        "observed_checksum": 127857
+      }
+    ],
+    "application_id": "application_1788279331828_16657",
+    "spark": "3.5.3",
+    "configuration": {
+      "spark.eventLog.dir": "hdfs:///user/jw10014_nyu_edu/dominicks_rebuild/20261213_v1/events",
+      "spark.eventLog.enabled": "true",
+      "spark.executor.memory": "4g",
+      "spark.driver.memory": "3g",
+      "spark.dynamicAllocation.enabled": "false",
+      "spark.executor.instances": "2",
+      "spark.sql.ansi.enabled": "false",
+      "spark.sql.shuffle.partitions": "64",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.executor.cores": "2",
+      "spark.master": "yarn"
+    },
+    "round": 2,
+    "executors": 2,
+    "sequence": 5
+  },
+  {
+    "source": "raw",
+    "seconds": 153.6301088836044,
+    "checksums": [
+      {
+        "category": "coo",
+        "rows": 13179322,
+        "units": 62256181,
+        "sales": "123828335.1216156641",
+        "matched": 13179322,
+        "rolling_checksum": "485798094.8297919901",
+        "observed_checksum": 127072
+      },
+      {
+        "category": "sdr",
+        "rows": 17476933,
+        "units": 297652512,
+        "sales": "483049971.4687104013",
+        "matched": 17476933,
+        "rolling_checksum": "1893849160.4453177956",
+        "observed_checksum": 127857
+      }
+    ],
+    "application_id": "application_1788279331828_16658",
+    "spark": "3.5.3",
+    "configuration": {
+      "spark.eventLog.dir": "hdfs:///user/jw10014_nyu_edu/dominicks_rebuild/20261213_v1/events",
+      "spark.executor.instances": "4",
+      "spark.eventLog.enabled": "true",
+      "spark.executor.memory": "4g",
+      "spark.driver.memory": "3g",
+      "spark.dynamicAllocation.enabled": "false",
+      "spark.sql.ansi.enabled": "false",
+      "spark.sql.shuffle.partitions": "64",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.executor.cores": "2",
+      "spark.master": "yarn"
+    },
+    "round": 2,
+    "executors": 4,
+    "sequence": 6
+  },
+  {
+    "source": "raw",
+    "seconds": 290.39046047627926,
+    "checksums": [
+      {
+        "category": "coo",
+        "rows": 13179322,
+        "units": 62256181,
+        "sales": "123828335.1216156641",
+        "matched": 13179322,
+        "rolling_checksum": "485798094.8297919901",
+        "observed_checksum": 127072
+      },
+      {
+        "category": "sdr",
+        "rows": 17476933,
+        "units": 297652512,
+        "sales": "483049971.4687104013",
+        "matched": 17476933,
+        "rolling_checksum": "1893849160.4453177956",
+        "observed_checksum": 127857
+      }
+    ],
+    "application_id": "application_1788279331828_16660",
+    "spark": "3.5.3",
+    "configuration": {
+      "spark.eventLog.dir": "hdfs:///user/jw10014_nyu_edu/dominicks_rebuild/20261213_v1/events",
+      "spark.eventLog.enabled": "true",
+      "spark.executor.memory": "4g",
+      "spark.driver.memory": "3g",
+      "spark.dynamicAllocation.enabled": "false",
+      "spark.executor.instances": "2",
+      "spark.sql.ansi.enabled": "false",
+      "spark.sql.shuffle.partitions": "64",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.executor.cores": "2",
+      "spark.master": "yarn"
+    },
+    "round": 3,
+    "executors": 2,
+    "sequence": 7
+  },
+  {
+    "source": "raw",
+    "seconds": 153.29115260392427,
+    "checksums": [
+      {
+        "category": "coo",
+        "rows": 13179322,
+        "units": 62256181,
+        "sales": "123828335.1216156641",
+        "matched": 13179322,
+        "rolling_checksum": "485798094.8297919901",
+        "observed_checksum": 127072
+      },
+      {
+        "category": "sdr",
+        "rows": 17476933,
+        "units": 297652512,
+        "sales": "483049971.4687104013",
+        "matched": 17476933,
+        "rolling_checksum": "1893849160.4453177956",
+        "observed_checksum": 127857
+      }
+    ],
+    "application_id": "application_1788279331828_16661",
+    "spark": "3.5.3",
+    "configuration": {
+      "spark.eventLog.dir": "hdfs:///user/jw10014_nyu_edu/dominicks_rebuild/20261213_v1/events",
+      "spark.executor.instances": "4",
+      "spark.eventLog.enabled": "true",
+      "spark.executor.memory": "4g",
+      "spark.driver.memory": "3g",
+      "spark.dynamicAllocation.enabled": "false",
+      "spark.sql.ansi.enabled": "false",
+      "spark.sql.shuffle.partitions": "64",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.executor.cores": "2",
+      "spark.master": "yarn"
+    },
+    "round": 3,
+    "executors": 4,
+    "sequence": 8
+  },
+  {
+    "source": "raw",
+    "seconds": 544.6185914874077,
+    "checksums": [
+      {
+        "category": "coo",
+        "rows": 13179322,
+        "units": 62256181,
+        "sales": "123828335.1216156641",
+        "matched": 13179322,
+        "rolling_checksum": "485798094.8297919901",
+        "observed_checksum": 127072
+      },
+      {
+        "category": "sdr",
+        "rows": 17476933,
+        "units": 297652512,
+        "sales": "483049971.4687104013",
+        "matched": 17476933,
+        "rolling_checksum": "1893849160.4453177956",
+        "observed_checksum": 127857
+      }
+    ],
+    "application_id": "application_1788279331828_16662",
+    "spark": "3.5.3",
+    "configuration": {
+      "spark.eventLog.dir": "hdfs:///user/jw10014_nyu_edu/dominicks_rebuild/20261213_v1/events",
+      "spark.eventLog.enabled": "true",
+      "spark.executor.memory": "4g",
+      "spark.driver.memory": "3g",
+      "spark.executor.instances": "1",
+      "spark.dynamicAllocation.enabled": "false",
+      "spark.sql.ansi.enabled": "false",
+      "spark.sql.shuffle.partitions": "64",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.executor.cores": "2",
+      "spark.master": "yarn"
+    },
+    "round": 3,
+    "executors": 1,
+    "sequence": 9
+  }
+]

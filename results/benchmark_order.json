@@ -1,0 +1,38 @@
+[
+  {
+    "round": 1,
+    "executors": 1
+  },
+  {
+    "round": 1,
+    "executors": 2
+  },
+  {
+    "round": 1,
+    "executors": 4
+  },
+  {
+    "round": 2,
+    "executors": 1
+  },
+  {
+    "round": 2,
+    "executors": 2
+  },
+  {
+    "round": 2,
+    "executors": 4
+  },
+  {
+    "round": 3,
+    "executors": 2
+  },
+  {
+    "round": 3,
+    "executors": 4
+  },
+  {
+    "round": 3,
+    "executors": 1
+  }
+]

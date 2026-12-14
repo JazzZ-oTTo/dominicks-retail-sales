@@ -1,8 +1,10 @@
-.venv/
-data/
-work/
 __pycache__/
 *.pyc
-spark-warehouse/
-metastore_db/
-.DS_Store
+.venv*/
+tools/node_modules/
+data/
+evidence/
+figures/
+delivery/
+retail_evidence.zip
+*.log

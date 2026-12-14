@@ -1,0 +1,18 @@
+{
+  "release_id": "jw10014-20261213-v1",
+  "repository": "https://github.com/JazzZ-oTTo/dominicks-retail-sales",
+  "execution_owner": "jw10014_nyu_edu",
+  "cluster_working_directory": "/home/jw10014_nyu_edu/retail_sales_20261213",
+  "hdfs_base": "/user/jw10014_nyu_edu/dominicks_rebuild/20261213_v1",
+  "curated": "hdfs:///user/jw10014_nyu_edu/dominicks_rebuild/20261213_v1/full/curated",
+  "full_application_id": "application_1788279331828_16644",
+  "full_pipeline_seconds": 584.0477616786957,
+  "benchmark_scope": "raw CSV parsing, validation, deduplication/conflict handling, product join, store-week aggregation and numeric range windows; excludes acquisition, startup, artifact writes and price/promotion analysis",
+  "benchmark_median_seconds": {
+    "1": 543.6026420611888,
+    "2": 267.7346832770854,
+    "4": 153.6301088836044
+  },
+  "artifact_bytes": 509810,
+  "artifact_sha256": "9b92d63de427d871406131ac32d1a416ed5512668394d8670a142ae3d184d5a6"
+}

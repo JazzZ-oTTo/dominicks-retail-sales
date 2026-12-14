@@ -1,0 +1,412 @@
+{
+  "verified_at_utc": "2026-12-14T03:05:32Z",
+  "full_pipeline": {
+    "status": "SUCCEEDED",
+    "master": "yarn",
+    "application_id": "application_1788279331828_16644",
+    "spark": "3.5.3",
+    "python": "3.11.14",
+    "seconds": 584.0477616786957,
+    "stages": [
+      {
+        "stage": "cleaned",
+        "elapsed_seconds": 271.673
+      },
+      {
+        "stage": "curated_written",
+        "elapsed_seconds": 383.189
+      },
+      {
+        "stage": "rankings_and_trends",
+        "elapsed_seconds": 441.427
+      },
+      {
+        "stage": "price_and_promotion",
+        "elapsed_seconds": 584.045
+      }
+    ],
+    "raw": "hdfs:///user/jw10014_nyu_edu/dominicks_rebuild/20261213_v1/raw",
+    "output": "hdfs:///user/jw10014_nyu_edu/dominicks_rebuild/20261213_v1/full",
+    "configuration": {
+      "spark.eventLog.dir": "hdfs:///user/jw10014_nyu_edu/dominicks_rebuild/20261213_v1/events",
+      "spark.eventLog.enabled": "true",
+      "spark.executor.memory": "4g",
+      "spark.driver.memory": "3g",
+      "spark.dynamicAllocation.enabled": "false",
+      "spark.executor.instances": "2",
+      "spark.sql.ansi.enabled": "false",
+      "spark.sql.shuffle.partitions": "64",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.executor.cores": "2",
+      "spark.master": "yarn"
+    }
+  },
+  "demo_rehearsal": {
+    "application_id": "application_1788279331828_16646",
+    "query_seconds": 41.37953416630626
+  },
+  "category_totals": {
+    "coo": {
+      "category": "coo",
+      "rows": "13179322",
+      "stores": "93",
+      "products": "1126",
+      "weeks": "388",
+      "min_week": "1",
+      "max_week": "399",
+      "units": "62256181",
+      "sales": "123828335.1216156641",
+      "zero_move_rows": "5610893"
+    },
+    "sdr": {
+      "category": "sdr",
+      "rows": "17476933",
+      "stores": "93",
+      "products": "1720",
+      "weeks": "390",
+      "min_week": "1",
+      "max_week": "399",
+      "units": "297652512",
+      "sales": "483049971.4687104013",
+      "zero_move_rows": "6735190"
+    }
+  },
+  "summary_reconciliation": {
+    "coo": {
+      "products": {
+        "units": 62256181,
+        "sales": "123828335.1216156641"
+      },
+      "weekly": {
+        "units": 62256181,
+        "sales": "123828335.1216156641"
+      }
+    },
+    "sdr": {
+      "products": {
+        "units": 297652512,
+        "sales": "483049971.4687104013"
+      },
+      "weekly": {
+        "units": 297652512,
+        "sales": "483049971.4687104013"
+      }
+    }
+  },
+  "benchmark_summary": [
+    {
+      "executors": 1,
+      "trials_seconds": [
+        543.6026420611888,
+        478.454604100436,
+        544.6185914874077
+      ],
+      "median_seconds": 543.6026420611888,
+      "apps": [
+        "application_1788279331828_16648",
+        "application_1788279331828_16655",
+        "application_1788279331828_16662"
+      ]
+    },
+    {
+      "executors": 2,
+      "trials_seconds": [
+        267.7346832770854,
+        261.8419711254537,
+        290.39046047627926
+      ],
+      "median_seconds": 267.7346832770854,
+      "apps": [
+        "application_1788279331828_16652",
+        "application_1788279331828_16657",
+        "application_1788279331828_16660"
+      ]
+    },
+    {
+      "executors": 4,
+      "trials_seconds": [
+        169.40469020046294,
+        153.6301088836044,
+        153.29115260392427
+      ],
+      "median_seconds": 153.6301088836044,
+      "apps": [
+        "application_1788279331828_16654",
+        "application_1788279331828_16658",
+        "application_1788279331828_16661"
+      ]
+    }
+  ],
+  "all_nine_checksums_equal": true,
+  "yarn_states": {
+    "application_1788279331828_16644": "SUCCEEDED",
+    "application_1788279331828_16646": "SUCCEEDED",
+    "application_1788279331828_16648": "SUCCEEDED",
+    "application_1788279331828_16652": "SUCCEEDED",
+    "application_1788279331828_16654": "SUCCEEDED",
+    "application_1788279331828_16655": "SUCCEEDED",
+    "application_1788279331828_16657": "SUCCEEDED",
+    "application_1788279331828_16658": "SUCCEEDED",
+    "application_1788279331828_16660": "SUCCEEDED",
+    "application_1788279331828_16661": "SUCCEEDED",
+    "application_1788279331828_16662": "SUCCEEDED"
+  },
+  "event_metrics": {
+    "application_1788279331828_16644": {
+      "successful_tasks": 1862,
+      "failed_tasks": 0,
+      "input_bytes": 10378168724,
+      "shuffle_read_bytes": 3434238635,
+      "shuffle_write_bytes": 3432570502,
+      "memory_spill_bytes": 8992716704,
+      "disk_spill_bytes": 769637197,
+      "executor_ids": [
+        "1",
+        "2"
+      ],
+      "log_sha256": "ed4e4ddb783ebb74d8dc1c2f352b180695167fdaa98e11aa67d7072d37c258c1",
+      "log_bytes": 26293538,
+      "application_seconds": 591.141,
+      "task_span_seconds": 578.676,
+      "startup_to_first_task_seconds": 12.404
+    },
+    "application_1788279331828_16646": {
+      "successful_tasks": 21,
+      "failed_tasks": 0,
+      "input_bytes": 382844452,
+      "shuffle_read_bytes": 343878,
+      "shuffle_write_bytes": 343878,
+      "memory_spill_bytes": 0,
+      "disk_spill_bytes": 0,
+      "executor_ids": [
+        "1",
+        "2"
+      ],
+      "log_sha256": "60013b8ce5c3a234526c9f276d3a253a9861fae38ee5e96667cd9715df6c8c7d",
+      "log_bytes": 682951,
+      "application_seconds": 48.164,
+      "task_span_seconds": 37.373,
+      "startup_to_first_task_seconds": 10.737
+    },
+    "application_1788279331828_16648": {
+      "successful_tasks": 92,
+      "failed_tasks": 0,
+      "input_bytes": 4262708652,
+      "shuffle_read_bytes": 2787132600,
+      "shuffle_write_bytes": 2787132038,
+      "memory_spill_bytes": 0,
+      "disk_spill_bytes": 0,
+      "executor_ids": [
+        "1"
+      ],
+      "log_sha256": "aa502c13acbc042aa23a629bf672644692b281b6b8cc8344323d40e923e361be",
+      "log_bytes": 2656143,
+      "application_seconds": 550.712,
+      "task_span_seconds": 535.883,
+      "startup_to_first_task_seconds": 14.686
+    },
+    "application_1788279331828_16652": {
+      "successful_tasks": 94,
+      "failed_tasks": 0,
+      "input_bytes": 4262708652,
+      "shuffle_read_bytes": 2787168009,
+      "shuffle_write_bytes": 2787167452,
+      "memory_spill_bytes": 0,
+      "disk_spill_bytes": 0,
+      "executor_ids": [
+        "1",
+        "2"
+      ],
+      "log_sha256": "408615d074bc39a306a0e2e9912e3f0e1764a65943dc12ac0f880a3f10d2d695",
+      "log_bytes": 2691337,
+      "application_seconds": 274.973,
+      "task_span_seconds": 260.42,
+      "startup_to_first_task_seconds": 14.315
+    },
+    "application_1788279331828_16654": {
+      "successful_tasks": 103,
+      "failed_tasks": 0,
+      "input_bytes": 4262739116,
+      "shuffle_read_bytes": 2785688289,
+      "shuffle_write_bytes": 2785687731,
+      "memory_spill_bytes": 0,
+      "disk_spill_bytes": 0,
+      "executor_ids": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "log_sha256": "8ebba75017a586603632c25c1753f749f498d032dca4e467e3e4fa9a71d9eea2",
+      "log_bytes": 2789080,
+      "application_seconds": 176.458,
+      "task_span_seconds": 162.068,
+      "startup_to_first_task_seconds": 14.243
+    },
+    "application_1788279331828_16655": {
+      "successful_tasks": 92,
+      "failed_tasks": 0,
+      "input_bytes": 4262708652,
+      "shuffle_read_bytes": 2787132600,
+      "shuffle_write_bytes": 2787132038,
+      "memory_spill_bytes": 0,
+      "disk_spill_bytes": 0,
+      "executor_ids": [
+        "1"
+      ],
+      "log_sha256": "d8e144fcb9cd971a0ee862300c609a6e4905ea04310362ba590bf6ce975a02cc",
+      "log_bytes": 2656148,
+      "application_seconds": 485.426,
+      "task_span_seconds": 471.292,
+      "startup_to_first_task_seconds": 13.938
+    },
+    "application_1788279331828_16657": {
+      "successful_tasks": 94,
+      "failed_tasks": 0,
+      "input_bytes": 4262708652,
+      "shuffle_read_bytes": 2788173397,
+      "shuffle_write_bytes": 2788172840,
+      "memory_spill_bytes": 0,
+      "disk_spill_bytes": 0,
+      "executor_ids": [
+        "1",
+        "2"
+      ],
+      "log_sha256": "8fbfc1eae51d74dad617fd19b2ab1650274d5db875827bfe4b44afbfa898db01",
+      "log_bytes": 2709348,
+      "application_seconds": 268.75,
+      "task_span_seconds": 254.551,
+      "startup_to_first_task_seconds": 14.045
+    },
+    "application_1788279331828_16658": {
+      "successful_tasks": 103,
+      "failed_tasks": 0,
+      "input_bytes": 4262726732,
+      "shuffle_read_bytes": 2785420350,
+      "shuffle_write_bytes": 2785419792,
+      "memory_spill_bytes": 0,
+      "disk_spill_bytes": 0,
+      "executor_ids": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "log_sha256": "dd22235d572cabc14d0fd7522ddbb38d8d6bb8a5dc2bbbc43f5b981db59e4279",
+      "log_bytes": 2789027,
+      "application_seconds": 160.54,
+      "task_span_seconds": 146.207,
+      "startup_to_first_task_seconds": 14.192
+    },
+    "application_1788279331828_16660": {
+      "successful_tasks": 94,
+      "failed_tasks": 0,
+      "input_bytes": 4262708652,
+      "shuffle_read_bytes": 2787508273,
+      "shuffle_write_bytes": 2787507716,
+      "memory_spill_bytes": 0,
+      "disk_spill_bytes": 0,
+      "executor_ids": [
+        "1",
+        "2"
+      ],
+      "log_sha256": "8a78915814f9ed2d2f220bb32492e967c3f19b063b6c73b2a738a19d75523451",
+      "log_bytes": 2701883,
+      "application_seconds": 297.321,
+      "task_span_seconds": 280.962,
+      "startup_to_first_task_seconds": 16.191
+    },
+    "application_1788279331828_16661": {
+      "successful_tasks": 103,
+      "failed_tasks": 0,
+      "input_bytes": 4262594124,
+      "shuffle_read_bytes": 2785528204,
+      "shuffle_write_bytes": 2785527646,
+      "memory_spill_bytes": 0,
+      "disk_spill_bytes": 0,
+      "executor_ids": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "log_sha256": "689baf43019695554d8f368027c580cbea9077d6c0cfd232529c8541176e67bf",
+      "log_bytes": 2788873,
+      "application_seconds": 160.091,
+      "task_span_seconds": 146.048,
+      "startup_to_first_task_seconds": 13.895
+    },
+    "application_1788279331828_16662": {
+      "successful_tasks": 92,
+      "failed_tasks": 0,
+      "input_bytes": 4262708652,
+      "shuffle_read_bytes": 2787132600,
+      "shuffle_write_bytes": 2787132038,
+      "memory_spill_bytes": 0,
+      "disk_spill_bytes": 0,
+      "executor_ids": [
+        "1"
+      ],
+      "log_sha256": "51a50740a76a0a70263371898944ae95a3dea985804800c442fd9db9f63e818d",
+      "log_bytes": 2656198,
+      "application_seconds": 551.41,
+      "task_span_seconds": 537.375,
+      "startup_to_first_task_seconds": 13.877
+    }
+  },
+  "independent_full": {
+    "passed": true,
+    "seconds": 276.81495017558336,
+    "method": "All original rows streamed with independent csv and Decimal; source metadata checked separately; no valid dedup/conflict removals verified as precondition",
+    "categories": {
+      "sdr": {
+        "source_rows": 17730501,
+        "rows": 17476933,
+        "units": 297652512,
+        "sales": "483049971.4687104013",
+        "matched": 17476933,
+        "unmatched": 0,
+        "missing_description": 0,
+        "zero_move": 6735190,
+        "hex_sales_delta": -0.001507999920347003,
+        "absolute_hex_sales_delta": 0.010860000098376399,
+        "rolling_checksum": "1893849160.4453177956",
+        "observed_checksum": 127857
+      },
+      "coo": {
+        "source_rows": 13447807,
+        "rows": 13179322,
+        "units": 62256181,
+        "sales": "123828335.1216156641",
+        "matched": 13179322,
+        "unmatched": 0,
+        "missing_description": 124,
+        "zero_move": 5610893,
+        "hex_sales_delta": 5.0999997966982846e-05,
+        "absolute_hex_sales_delta": 7.099999242843325e-05,
+        "rolling_checksum": "485798094.8297919901",
+        "observed_checksum": 127072
+      }
+    }
+  },
+  "metadata_quality": [
+    {
+      "category": "sdr",
+      "unmatched_rows": "0",
+      "matched_missing_description_rows": "0",
+      "unmatched_sales": "0E-10"
+    },
+    {
+      "category": "coo",
+      "unmatched_rows": "0",
+      "matched_missing_description_rows": "124",
+      "unmatched_sales": "0E-10"
+    }
+  ],
+  "parquet_layout": {
+    "files": 4,
+    "bytes": 336890905,
+    "min_file_bytes": 58320220,
+    "max_file_bytes": 107230928
+  }
+}

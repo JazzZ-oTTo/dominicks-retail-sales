@@ -1,0 +1,3 @@
+category,input_rows,malformed,missing_key,missing_numeric,invalid_ok,nonpositive_qty,negative_move,negative_price,zero_price_positive_move,rejected_union
+coo,13447807,0,774,774,268485,0,0,0,1499,268485
+sdr,17730501,0,0,0,253568,0,0,0,2614,253568

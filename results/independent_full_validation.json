@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "seconds": 276.81495017558336,
+  "method": "All original rows streamed with independent csv and Decimal; source metadata checked separately; no valid dedup/conflict removals verified as precondition",
+  "categories": {
+    "sdr": {
+      "source_rows": 17730501,
+      "rows": 17476933,
+      "units": 297652512,
+      "sales": "483049971.4687104013",
+      "matched": 17476933,
+      "unmatched": 0,
+      "missing_description": 0,
+      "zero_move": 6735190,
+      "hex_sales_delta": -0.001507999920347003,
+      "absolute_hex_sales_delta": 0.010860000098376399,
+      "rolling_checksum": "1893849160.4453177956",
+      "observed_checksum": 127857
+    },
+    "coo": {
+      "source_rows": 13447807,
+      "rows": 13179322,
+      "units": 62256181,
+      "sales": "123828335.1216156641",
+      "matched": 13179322,
+      "unmatched": 0,
+      "missing_description": 124,
+      "zero_move": 5610893,
+      "hex_sales_delta": 5.0999997966982846e-05,
+      "absolute_hex_sales_delta": 7.099999242843325e-05,
+      "rolling_checksum": "485798094.8297919901",
+      "observed_checksum": 127072
+    }
+  }
+}
